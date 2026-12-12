@@ -4,7 +4,7 @@ import google.generativeai as genai
 import os
 import json
 
-genai.configure(api_key='')
+genai.configure(api_key=os.environ.get('GEMINI_API_KEY', ''))
 
 class ResumeParser:
     def __init__(self):
